@@ -1,6 +1,6 @@
 # apple music playlists
 
-a read-only playlist import plugin for nuclear. paste a public apple music
+a read-only playlist import plugin for sonarium. paste a public apple music
 playlist link and get its track list as a local playlist.
 
 - reads the public playlist page at `music.apple.com` with a browser user
@@ -15,13 +15,13 @@ playlist link and get its track list as a local playlist.
   title
 - follows pagination links embedded in the serialized data, capped at 1000
   tracks
-- tracks are metadata only: nuclear matches them against your streaming
+- tracks are metadata only: sonarium matches them against your streaming
   providers when you play the playlist
 - contacts only `music.apple.com`, through `api.Http.fetch`
 
 ## install
 
-install **apple music playlists** from the nuclear plugin store. the playlists
+install **apple music playlists** from the sonarium plugin store. the playlists
 provider shows up in the playlist import flow; paste a link there.
 
 ## supported links
