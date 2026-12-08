@@ -15,7 +15,7 @@
     "category": "playlists",
     "icon": {
       "type": "link",
-      "link": "https://raw.githubusercontent.com/sonariumapp/nuclear-plugin-apple-playlist/main/assets/icon.svg"
+      "link": "https://raw.githubusercontent.com/sonariumapp/sonarium-plugin-apple-playlist/main/assets/icon.svg"
     },
     "permissions": [
       "network"
