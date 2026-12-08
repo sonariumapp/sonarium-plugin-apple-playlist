@@ -1,0 +1,226 @@
+{
+  "data": [
+    {
+      "intent": {
+        "kind": "playlist"
+      },
+      "data": {
+        "canonicalURL": "https://music.apple.com/us/playlist/apple-test-playlist/pl.abc123",
+        "seoData": {
+          "pageTitle": "Apple Test Playlist - Playlist - Apple Music"
+        },
+        "sections": [
+          {
+            "id": "playlist-detail-header-section - pl.abc123",
+            "itemKind": "containerDetailHeaderLockup",
+            "items": [
+              {
+                "id": "playlist-detail-header - pl.abc123",
+                "title": "  Apple Test Playlist  ",
+                "artwork": {
+                  "dictionary": {
+                    "bgColor": "d6a659",
+                    "width": 3840,
+                    "height": 3840,
+                    "url": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/test/cover.png/{w}x{h}bb.{f}"
+                  }
+                },
+                "contentDescriptor": {
+                  "kind": "playlist",
+                  "identifiers": {
+                    "storeAdamID": "pl.abc123"
+                  },
+                  "url": "https://music.apple.com/us/playlist/apple-test-playlist/pl.abc123"
+                }
+              }
+            ]
+          },
+          {
+            "id": "track-list - pl.abc123",
+            "itemKind": "trackLockup",
+            "items": [
+              {
+                "id": "track-lockup - pl.abc123 - 111",
+                "title": "  Song One  ",
+                "duration": 225835,
+                "isDisabled": false,
+                "isPreviewMode": true,
+                "artistName": "Artist One & Artist Two",
+                "subtitleLinks": [
+                  {
+                    "title": "Artist One"
+                  },
+                  {
+                    "title": "Artist Two"
+                  }
+                ],
+                "contentDescriptor": {
+                  "kind": "song",
+                  "identifiers": {
+                    "storeAdamID": "111"
+                  },
+                  "url": "https://music.apple.com/us/album/song-one/999?i=111"
+                }
+              },
+              {
+                "id": "track-lockup - pl.abc123 - 222",
+                "title": "Song Two",
+                "duration": 180000,
+                "artistName": "Solo Artist",
+                "subtitleLinks": [],
+                "contentDescriptor": {
+                  "kind": "song",
+                  "identifiers": {
+                    "storeAdamID": "222"
+                  },
+                  "url": "https://music.apple.com/us/album/song-two/998?i=222"
+                }
+              },
+              {
+                "id": "track-lockup - pl.abc123 - 333",
+                "title": "Song Three",
+                "duration": 200500,
+                "artistName": "Artist A, Artist B & Artist C",
+                "subtitleLinks": [
+                  {
+                    "title": "Artist A"
+                  },
+                  {
+                    "title": "Artist B"
+                  },
+                  {
+                    "title": "Artist C"
+                  }
+                ],
+                "contentDescriptor": {
+                  "kind": "song",
+                  "identifiers": {
+                    "storeAdamID": "333"
+                  },
+                  "url": "https://music.apple.com/us/album/song-three/997?i=333"
+                }
+              },
+              {
+                "id": "track-lockup - pl.abc123 - 444",
+                "title": "Disabled Song",
+                "duration": 123000,
+                "isDisabled": true,
+                "artistName": "Blocked Artist",
+                "subtitleLinks": [
+                  {
+                    "title": "Blocked Artist"
+                  }
+                ],
+                "contentDescriptor": {
+                  "kind": "song",
+                  "identifiers": {
+                    "storeAdamID": "444"
+                  },
+                  "url": "https://music.apple.com/us/album/disabled-song/996?i=444"
+                }
+              },
+              {
+                "id": "track-lockup - pl.abc123 - 555",
+                "title": "Hidden Song",
+                "duration": 123000,
+                "hidden": true,
+                "artistName": "Hidden Artist",
+                "subtitleLinks": [
+                  {
+                    "title": "Hidden Artist"
+                  }
+                ],
+                "contentDescriptor": {
+                  "kind": "song",
+                  "identifiers": {
+                    "storeAdamID": "555"
+                  },
+                  "url": "https://music.apple.com/us/album/hidden-song/995?i=555"
+                }
+              },
+              {
+                "id": "track-lockup - pl.abc123 - 666",
+                "title": "Music Video",
+                "duration": 123000,
+                "artistName": "Video Artist",
+                "subtitleLinks": [
+                  {
+                    "title": "Video Artist"
+                  }
+                ],
+                "contentDescriptor": {
+                  "kind": "musicVideo",
+                  "identifiers": {
+                    "storeAdamID": "666"
+                  },
+                  "url": "https://music.apple.com/us/album/music-video/994?i=666"
+                }
+              },
+              {
+                "id": "track-lockup - pl.abc123 - no-id",
+                "title": "Missing Id",
+                "duration": 123000,
+                "artistName": "No Id",
+                "subtitleLinks": [
+                  {
+                    "title": "No Id"
+                  }
+                ],
+                "contentDescriptor": {
+                  "kind": "song",
+                  "identifiers": {},
+                  "url": "https://music.apple.com/us/album/missing-id/993"
+                }
+              },
+              {
+                "id": "track-lockup - pl.abc123 - 777",
+                "title": "   ",
+                "duration": 123000,
+                "artistName": "No Title",
+                "subtitleLinks": [
+                  {
+                    "title": "No Title"
+                  }
+                ],
+                "contentDescriptor": {
+                  "kind": "song",
+                  "identifiers": {
+                    "storeAdamID": "777"
+                  },
+                  "url": "https://music.apple.com/us/album/no-title/992?i=777"
+                }
+              },
+              {
+                "id": "track-lockup - pl.abc123 - 888",
+                "title": "Song Four",
+                "duration": null,
+                "artistName": "Artist Four",
+                "subtitleLinks": [
+                  {
+                    "title": "Artist Four"
+                  }
+                ],
+                "contentDescriptor": {
+                  "kind": "song",
+                  "identifiers": {
+                    "storeAdamID": "888"
+                  },
+                  "url": "https://example.com/not-apple"
+                }
+              }
+            ]
+          },
+          {
+            "id": "track-list-footer-section - pl.abc123",
+            "itemKind": "containerDetailTracklistFooterLockup",
+            "items": [
+              {
+                "description": "4 songs, 18 minutes"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

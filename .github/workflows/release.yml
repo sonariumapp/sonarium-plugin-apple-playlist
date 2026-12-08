@@ -1,0 +1,24 @@
+name: release
+
+on:
+  push:
+    tags:
+      - 'v*'
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: run tests
+        run: node --test
+      - name: zip the plugin
+        run: |
+          zip -r plugin.zip index.js package.json README.md LICENSE assets/icon.svg
+      - uses: softprops/action-gh-release@v2
+        with:
+          draft: true
+          files: plugin.zip

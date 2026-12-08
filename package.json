@@ -1,0 +1,24 @@
+{
+  "name": "nuclear-plugin-apple-playlist",
+  "version": "1.0.0",
+  "description": "read-only apple music playlist import for nuclear.",
+  "author": "visadaking",
+  "license": "AGPL-3.0-only",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test",
+    "live": "node scripts/live-import.mjs"
+  },
+  "nuclear": {
+    "displayName": "Apple Music Playlists",
+    "category": "playlists",
+    "icon": {
+      "type": "link",
+      "link": "https://raw.githubusercontent.com/sonariumapp/nuclear-plugin-apple-playlist/main/assets/icon.svg"
+    },
+    "permissions": [
+      "network"
+    ]
+  }
+}

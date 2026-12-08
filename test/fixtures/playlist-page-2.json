@@ -1,0 +1,52 @@
+{
+  "data": [
+    {
+      "data": {
+        "sections": [
+          {
+            "id": "track-list - pl.abc123",
+            "itemKind": "trackLockup",
+            "items": [
+              {
+                "id": "track-lockup - pl.abc123 - 999",
+                "title": "Page Two Song",
+                "duration": 190000,
+                "artistName": "Page Two Artist",
+                "subtitleLinks": [
+                  {
+                    "title": "Page Two Artist"
+                  }
+                ],
+                "contentDescriptor": {
+                  "kind": "song",
+                  "identifiers": {
+                    "storeAdamID": "999"
+                  },
+                  "url": "https://music.apple.com/us/album/page-two-song/991?i=999"
+                }
+              },
+              {
+                "id": "track-lockup - pl.abc123 - 1000",
+                "title": "Page Two Song Two",
+                "duration": 210000,
+                "artistName": "Page Two Artist",
+                "subtitleLinks": [
+                  {
+                    "title": "Page Two Artist"
+                  }
+                ],
+                "contentDescriptor": {
+                  "kind": "song",
+                  "identifiers": {
+                    "storeAdamID": "1000"
+                  },
+                  "url": "https://music.apple.com/us/album/page-two-song-two/990?i=1000"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

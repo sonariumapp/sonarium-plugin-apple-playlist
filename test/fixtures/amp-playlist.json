@@ -1,0 +1,35 @@
+{
+  "@context": "http://schema.org",
+  "@type": "MusicPlaylist",
+  "name": "Apple Amp Test Playlist",
+  "description": "Listen to the Apple Amp Test Playlist on Apple Music.",
+  "numTracks": 2,
+  "author": {
+    "@type": "Person",
+    "name": "Apple Music"
+  },
+  "track": [
+    {
+      "@type": "MusicRecording",
+      "name": "Amp Song One",
+      "url": "https://music.apple.com/us/song/amp-song-one/1234567890",
+      "duration": "PT3M45S",
+      "audio": {
+        "@type": "AudioObject",
+        "name": "Amp Song One",
+        "duration": "PT3M45S",
+        "thumbnailUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/test/1200x630bb.jpg"
+      }
+    },
+    {
+      "@type": "MusicRecording",
+      "name": "Amp Song Two",
+      "url": "https://music.apple.com/us/song/amp-song-two/1234567891",
+      "duration": "PT1M2S",
+      "byArtist": {
+        "@type": "MusicGroup",
+        "name": "Amp Artist"
+      }
+    }
+  ]
+}
